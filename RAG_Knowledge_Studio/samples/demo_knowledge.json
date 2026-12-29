@@ -1,0 +1,32 @@
+[
+  {
+    "source": "Demo_Lab_Booking.txt",
+    "page": null,
+    "text": "Example Research Hub: laboratory booking policy. Research labs are open Monday to Friday from 9:00 AM to 5:00 PM. Book a research lab at least 24 hours before the session. Each lab booking may last up to three hours. A supervisor must approve bookings for new research students. Complete the lab induction before your first visit. Cancel a laboratory reservation at least four hours before the start time."
+  },
+  {
+    "source": "Demo_Dataset_Guide.txt",
+    "page": null,
+    "text": "Example Research Hub: text dataset guide. You may upload CSV and XLSX files for text analysis. The first Excel worksheet is imported. Each dataset needs a text column; supervised classification also needs a label column. Files must be smaller than 15 MB. This demo workspace accepts up to 20,000 input rows. Missing text and duplicate cleaned documents are removed before experiments. Keep a separate copy of your original dataset."
+  },
+  {
+    "source": "Demo_Workshops.txt",
+    "page": null,
+    "text": "Example Research Hub: training workshop policy. Register for a workshop at least three working days before the event. Each workshop has a maximum of 30 participants and a minimum of 12 participants. Workshop registration is free in this fictional demo policy. Cancel workshop attendance at least 24 hours before the workshop. A completion certificate requires attendance at the full session and completion of the practical exercise."
+  },
+  {
+    "source": "Demo_Research_Grants.txt",
+    "page": null,
+    "text": "Example Research Hub: small research grant guidelines. The fictional small research grant budget ceiling is RM5,000. Each small research project lasts ten months. Submit a research progress report every two months. The final report is due within 30 days after the project ends. Describe completed activities, spending, challenges and the next milestones in each progress report. These figures are demo data and are not rules of any real grant scheme."
+  },
+  {
+    "source": "Demo_Computing_Services.txt",
+    "page": null,
+    "text": "Example Research Hub: computing service guide. Reserve a GPU workstation at least one working day before use. A standard GPU booking lasts two hours. Large computing jobs need administrator approval. The demo system creates a backup every day and keeps backups for 30 days. Contact the computing helpdesk for account recovery or software installation support. The target initial response time for a routine support request is two working days."
+  },
+  {
+    "source": "Demo_Retrieval_Handbook.txt",
+    "page": null,
+    "text": "Example Research Hub: document question answering handbook. Keyword retrieval finds matching words using TF-IDF cosine similarity. Semantic retrieval uses sentence embeddings to compare meanings. Hybrid retrieval combines keyword and semantic ranks. Source citations connect answer passages to a filename and page. Evidence excerpts quote original text without generating a new answer. Always open the original source before using an answer in a research report. If no suitable evidence is found, add a relevant document or ask a more specific question."
+  }
+]
