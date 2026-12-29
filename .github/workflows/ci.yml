@@ -22,7 +22,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements-dev.txt
       - name: Lint (check code style and simple mistakes)
-        run: ruff check .
+        run: ruff check api mlops_lab views tests Home.py .
       - name: Test
         run: pytest
 
